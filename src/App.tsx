@@ -1,0 +1,24 @@
+import { useContext } from "react"
+import BudgetForm from "./components/BudgetForm"
+import { budgetContext } from "./context/BudgetContext"
+
+function App() {
+
+  const context = useContext(budgetContext)
+
+  return (
+
+
+    <>
+      <header className="bg-blue-600 max-h-72 py-8">
+        <h1 className="uppercase text-center font-black text-4xl text-white">PLANIFICADOR DE DATOS</h1>
+      </header>
+
+      <div className="max-w-3xl mx-auto bg-white shadow-lg rounded-lg mt-10 p-10">
+        <BudgetForm />
+      </div>
+    </>
+  )
+}
+
+export default App
